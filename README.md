@@ -10,7 +10,7 @@
 
 - Telegram 公告频道：[t.me/xhptv](https://t.me/xhptv)
 - 官方 TG 群：[t.me/xhy99com](https://t.me/xhy99com)
-- X（Twitter）：[@xiaohuangyougw](https://x.com/xiaohuangpyou))
+- X（Twitter）：[@xiaohuangpyou](https://x.com/xiaohuangpyou))
 
 ## 联系我们
 
